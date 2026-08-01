@@ -157,3 +157,11 @@ Read here: `./docs/deployment-guide.md`
 ## Documentation
 
 All docs in `./docs/` — see design-guidelines.md for full UI/UX spec, code-standards.md for patterns, system-architecture.md for diagrams.
+
+## Rules
+
+- Plan before coding
+- Use subagents
+- Verify everything
+- Learn from mistakes
+- Fix bugs autonomously
